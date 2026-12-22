@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header-dark.svg" width="100%" alt="김현수, 소프트웨어 개발자">
+<p><img src="assets/header-dark.svg" width="100%" alt="김현수, 소프트웨어 개발자"></p>
 
 프론트엔드, 백엔드, AI를 프로젝트마다 나눠 맡으며 서비스를 구현해 왔습니다.<br>
 만든 뒤에는 숫자로 검증하고, 결과를 보고 다시 고칩니다.
